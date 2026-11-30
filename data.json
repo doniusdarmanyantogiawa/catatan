@@ -7,6 +7,20 @@
     "amount": "500000"
   },
   {
+    "date": "2026-11-30",
+    "description": "Pengeluaran",
+    "type": "expense",
+    "category": "Penarikan ",
+    "amount": "200000"
+  },
+  {
+    "date": "2026-11-30",
+    "description": "Pengeluaran",
+    "type": "expense",
+    "category": "Meterai Digital",
+    "amount": "65000"
+  },
+  {
     "date": "2026-11-22",
     "description": "Pengeluaran",
     "type": "expense",
