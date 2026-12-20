@@ -7,6 +7,20 @@
     "amount": "6000000"
   },
   {
+    "date": "2026-12-20",
+    "description": "Pemasukan",
+    "type": "income",
+    "category": "Pemberian",
+    "amount": "100000"
+  },
+  {
+    "date": "2026-12-20",
+    "description": "Pengeluaran",
+    "type": "expense",
+    "category": "Penarikan ",
+    "amount": "360000"
+  },
+  {
     "date": "2026-11-30",
     "description": "Pengeluaran",
     "type": "expense",
