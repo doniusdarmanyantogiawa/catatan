@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-20",
+    "description": "Pemasukan",
+    "type": "income",
+    "category": "Gaji + THR ",
+    "amount": "6000000"
+  },
+  {
     "date": "2026-11-30",
     "description": "Pengeluaran",
     "type": "expense",
