@@ -35,6 +35,13 @@
     "amount": "390000"
   },
   {
+    "date": "2026-12-20",
+    "description": "Pengeluaran",
+    "type": "expense",
+    "category": "Yayasan THR",
+    "amount": "100000"
+  },
+  {
     "date": "2026-11-30",
     "description": "Pengeluaran",
     "type": "expense",
